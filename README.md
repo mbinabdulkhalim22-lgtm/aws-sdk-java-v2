@@ -1,3 +1,4 @@
+https://github.com/aws/aws-sdk-java-v2/releases/tag/2.61.0
 https://roadmap.sh/projects/ec2-instance/solutions?u=6b07905da721f2f330f89783
 https://roadmap.sh/projects/ec2-instance
 # AWS SDK for Java 2.0
